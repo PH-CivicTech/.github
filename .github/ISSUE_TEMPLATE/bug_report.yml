@@ -1,0 +1,10 @@
+--- 
+name: Bug report
+description: File a bug
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Clear, concise description
